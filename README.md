@@ -28,10 +28,3 @@ Saya terbuka untuk kolaborasi, proyek *open source*, atau diskusi tentang arsite
 
 * 📧 **Email:** aaliyahhazzahra02@gmail.com
 * 🔗 **LinkedIn:** [in/aaliyahhazzahra](https://www.linkedin.com/in/aaliyahhazzahra)
-
----
-### 📈 My GitHub Stats
-
-[![Aaliyah's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aaliyahazzahra&show_icons=true&theme=radical&hide=issues&count_private=true)](https://github.com/aaliyahazzahra)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aaliyahazzahra&layout=compact&hide=html,css,markdown&theme=radical)](https://github.com/aaliyahazzahra)
