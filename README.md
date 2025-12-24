@@ -12,7 +12,7 @@ Saya adalah seorang pemikir, pemecah masalah, dan pencinta sistem logis. Sebagai
 
 * 💙 **Fullstack Mobile:** Flutter & Dart (Telah membangun aplikasi LMS dan Sistem Absensi).
 * 🆕 **Next Chapter:** Sedang mendalami Web Developer (Fullstack) untuk memperluas *skillset*.
-* ⭐ **Motto:** Selalu ingin tahu dan tidak takut gagal. Saya adalah *newcomer* yang haus belajar!
+
 
 ### 🎓 Credential
 
